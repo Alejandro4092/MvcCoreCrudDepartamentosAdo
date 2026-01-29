@@ -1,0 +1,21 @@
+﻿@model Departamento
+
+@if (Model != null)
+{
+    <form method="post" asp-controller="Departamentos" asp-action="Edit">
+        <label>Id</label>
+        <input type="text" name="IdDepartamento" value="@Model.IdDepartamento"
+               class="form-control" readonly />
+        <label>Nombre</label>
+        <input type="text" name="Nombre" value="@Model.Nombre"
+               class="form-control" />
+        <label>Localidad</label>
+        <input type="text" name="Localidad" value="@Model.Localidad"
+               class="form-control" />
+        <button type="submit" class="btn btn-warning">Update</button>
+    </form>
+}
+
+<h2 style="color:fuchsia">
+    @ViewData["MENSAJE"]
+</h2>

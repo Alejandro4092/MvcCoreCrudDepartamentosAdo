@@ -1,0 +1,17 @@
+﻿@model Departamento
+<h1>Details</h1>
+
+<a asp-controller="Departamentos" asp-action="Index">Back to list</a>
+
+
+<ul class="list-group">
+    <li class="list-group-item">
+        Id: @Model.IdDepartamento
+    </li>
+    <li class="list-group-item">
+        Nombre: @Model.Nombre
+    </li>
+    <li class="list-group-item">
+        Direccion: @Model.Localidad
+    </li>
+</ul>
